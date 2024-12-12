@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Model Portfolio Guard"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Fake agencies reuse models' pictures. Check where yours are being used."
